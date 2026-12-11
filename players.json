@@ -527,7 +527,7 @@
   "pffRank" : 41,
   "positionRank" : 21,
   "lastYearStats" : "3 total TDs, 355 total yds | 248 rush yds, 3 rush TDs, 13 rec, 107 rec yds, 0 rec TDs",
-  "injuryStatus" : "HEALTHY",
+  "injuryStatus" : "QUESTIONABLE",
   "espnId" : "4259545",
   "byeWeek" : 10,
   "adp" : 170.0
@@ -553,7 +553,7 @@
   "pffRank" : 43,
   "positionRank" : 19,
   "lastYearStats" : "2 total TDs, 414 total yds | 52 tgt, 30 rec, 414 rec yds, 2 rec TDs",
-  "injuryStatus" : "HEALTHY",
+  "injuryStatus" : "QUESTIONABLE",
   "espnId" : "4241478",
   "byeWeek" : 10,
   "adp" : 170.0
@@ -709,7 +709,7 @@
   "pffRank" : 55,
   "positionRank" : 2,
   "lastYearStats" : "7 total TDs, 1371 total yds | 1172 pass yds, 6 pass TDs, 2 INTs, 199 rush yds, 1 rush TDs",
-  "injuryStatus" : "QUESTIONABLE",
+  "injuryStatus" : "HEALTHY",
   "espnId" : "4426348",
   "byeWeek" : 7,
   "adp" : 170.0
@@ -891,7 +891,7 @@
   "pffRank" : 69,
   "positionRank" : 33,
   "lastYearStats" : "2 total TDs, 362 total yds | 42 tgt, 26 rec, 362 rec yds, 2 rec TDs",
-  "injuryStatus" : "HEALTHY",
+  "injuryStatus" : "QUESTIONABLE",
   "espnId" : "4248528",
   "byeWeek" : 11,
   "adp" : 170.0
@@ -956,7 +956,7 @@
   "pffRank" : 74,
   "positionRank" : 6,
   "lastYearStats" : "12 total TDs, 1455 total yds | 1399 pass yds, 11 pass TDs, 3 INTs, 56 rush yds, 1 rush TDs",
-  "injuryStatus" : "HEALTHY",
+  "injuryStatus" : "QUESTIONABLE",
   "espnId" : "3915511",
   "byeWeek" : 6,
   "adp" : 170.0
@@ -1112,7 +1112,7 @@
   "pffRank" : 86,
   "positionRank" : 12,
   "lastYearStats" : "6 total TDs, 1110 total yds | 1100 pass yds, 6 pass TDs, 3 INTs, 10 rush yds, 0 rush TDs",
-  "injuryStatus" : "QUESTIONABLE",
+  "injuryStatus" : "HEALTHY",
   "espnId" : "12483",
   "byeWeek" : 11,
   "adp" : 170.0
@@ -1125,7 +1125,7 @@
   "pffRank" : 87,
   "positionRank" : 13,
   "lastYearStats" : "8 total TDs, 1331 total yds | 1224 pass yds, 7 pass TDs, 3 INTs, 107 rush yds, 1 rush TDs",
-  "injuryStatus" : "QUESTIONABLE",
+  "injuryStatus" : "HEALTHY",
   "espnId" : "4431611",
   "byeWeek" : 10,
   "adp" : 170.0
@@ -1281,7 +1281,7 @@
   "pffRank" : 99,
   "positionRank" : 32,
   "lastYearStats" : "3 total TDs, 416 total yds | 286 rush yds, 2 rush TDs, 18 rec, 130 rec yds, 1 rec TDs",
-  "injuryStatus" : "HEALTHY",
+  "injuryStatus" : "QUESTIONABLE",
   "espnId" : "4047365",
   "byeWeek" : 11,
   "adp" : 170.0
@@ -1476,7 +1476,7 @@
   "pffRank" : 114,
   "positionRank" : 48,
   "lastYearStats" : "0 total TDs, 275 total yds | 33 tgt, 21 rec, 275 rec yds, 0 rec TDs",
-  "injuryStatus" : "HEALTHY",
+  "injuryStatus" : "QUESTIONABLE",
   "espnId" : "4870653",
   "byeWeek" : 11,
   "adp" : 170.0
@@ -1866,7 +1866,7 @@
   "pffRank" : 144,
   "positionRank" : 59,
   "lastYearStats" : "0 total TDs, 128 total yds | 17 tgt, 10 rec, 128 rec yds, 0 rec TDs",
-  "injuryStatus" : "HEALTHY",
+  "injuryStatus" : "QUESTIONABLE",
   "espnId" : "4241463",
   "byeWeek" : 11,
   "adp" : 170.0
@@ -2399,7 +2399,7 @@
   "pffRank" : 185,
   "positionRank" : 79,
   "lastYearStats" : "0 total TDs, 194 total yds | 21 tgt, 16 rec, 194 rec yds, 0 rec TDs",
-  "injuryStatus" : "QUESTIONABLE",
+  "injuryStatus" : "HEALTHY",
   "espnId" : "4723820",
   "byeWeek" : 13,
   "adp" : 170.0
@@ -2867,7 +2867,7 @@
   "pffRank" : 221,
   "positionRank" : 79,
   "lastYearStats" : "1 total TDs, 218 total yds | 165 rush yds, 1 rush TDs, 5 rec, 53 rec yds, 0 rec TDs",
-  "injuryStatus" : "HEALTHY",
+  "injuryStatus" : "QUESTIONABLE",
   "espnId" : "4887558",
   "byeWeek" : 11,
   "adp" : 170.0
@@ -3114,7 +3114,7 @@
   "pffRank" : 240,
   "positionRank" : 98,
   "lastYearStats" : "1 total TDs, 183 total yds | 21 tgt, 14 rec, 183 rec yds, 1 rec TDs",
-  "injuryStatus" : "HEALTHY",
+  "injuryStatus" : "QUESTIONABLE",
   "espnId" : "4366031",
   "byeWeek" : 8,
   "adp" : 170.0
@@ -3608,7 +3608,7 @@
   "pffRank" : 278,
   "positionRank" : 40,
   "lastYearStats" : "0 total TDs, 0 total yds | 0 pass yds, 0 pass TDs, 0 INTs, 0 rush yds, 0 rush TDs",
-  "injuryStatus" : "HEALTHY",
+  "injuryStatus" : "QUESTIONABLE",
   "espnId" : "4241464",
   "byeWeek" : 8,
   "adp" : 170.0
