@@ -65,7 +65,14 @@
             position: fixed; inset: 0; pointer-events: none; z-index: -1;
             background: radial-gradient(ellipse 70% 45% at 50% 0%, color-mix(in srgb, var(--signal) 14%, transparent), transparent 70%);
         }
-        main { max-width: 640px; margin: 0 auto; padding: 56px 16px 32px; }
+        .banner { max-width: 960px; margin: 0 auto; padding: 68px 16px 0; }
+        .banner img {
+            display: block; width: 100%; height: auto; aspect-ratio: 3840 / 1646;
+            border-radius: 14px; border: 1px solid var(--hairline);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+        }
+        .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+        main { max-width: 640px; margin: 0 auto; padding: 32px 16px 32px; }
         section { margin-top: 40px; }
         a:focus-visible, button:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }
 
@@ -186,10 +193,14 @@
         <a href="user-guide_Android.html">Android User Guide</a>
     </nav>
 
+    <div class="banner">
+        <img src="AppStore-Header-3840x1646.png" width="3840" height="1646"
+             alt="FFL Draft Day Picker: Win your draft before it starts. AI picks, live stat breakdowns and unlimited mock drafts, powered by ESPN data.">
+    </div>
+
     <main>
         <header class="hero">
-            <img class="icon" src="FootballIcon1024.png" alt="FFL Draft Day Picker app icon" width="80" height="80">
-            <h1>FFL Draft Day Picker</h1>
+            <h1 class="sr-only">FFL Draft Day Picker</h1>
             <p class="lead">Your fantasy football draft kit. An AI advisor for your live draft, with the reasoning behind every pick.</p>
             <div class="pill"><i aria-hidden="true"></i>Redesign is launching now...</div>
             <div class="stores">
